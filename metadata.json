@@ -1,0 +1,9 @@
+{
+  "name": "Golden Cares Ireland",
+  "description": "An AI-powered elderly assistance and companion app localized for Ireland, featuring an emergency SOS, AI companion, simplified UI, and Irish local services.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
